@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CALCULADORA BASICA</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="calculadora">
+
+        <input type="text" id="pantalla" value="0" readonly>
+
+
+<div class="botones">
+
+    <button onclick="limpiar()">C</button>
+    <button onclick="raiz()">√</button>
+    <button onclick="operar('/')">÷</button>
+    <button onclick="operar('*')">×</button>
+
+    <button onclick="numero('7')">7</button>
+    <button onclick="numero('8')">8</button>
+    <button onclick="numero('9')">9</button>
+    <button onclick="operar('-')">−</button>
+
+    <button onclick="numero('4')">4</button>
+    <button onclick="numero('5')">5</button>
+    <button onclick="numero('6')">6</button>
+    <button onclick="operar('+')">+</button>
+
+    <button onclick="numero('1')">1</button>
+    <button onclick="numero('2')">2</button>
+    <button onclick="numero('3')">3</button>
+
+    <button onclick="numero('0')" class="cero">0</button>
+    <button onclick="decimal()">.</button>
+    <button onclick="resultado()" class="igual">=</button>
+
+</div>
+<section class="seccion-qr">
+    <h2>Escanea mi código QR</h2>
+    <p>Escanea para abrir mi calculadora desde cualquier lugar.</p>
+
+    <img
+        src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https%3A%2F%2Fjosiassotelocortez7-source.github.io%2FCalculadora-Basica%2F"
+        alt="Código QR de la calculadora">
+</section>
+    </div>
+
+    <script src="script.js"></script>
+    
+
+</body>
+</html>
